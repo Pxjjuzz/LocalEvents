@@ -24,6 +24,7 @@
     "docs:sources": "node scripts/source-register.mjs",
     "typecheck": "npm run typecheck -w @led/shared && npm run typecheck -w @led/server && npm run typecheck -w @led/web",
     "test": "vitest run",
+    "test:serverless": "npm run build -w @led/server && node scripts/smoke-serverless.mjs",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:e2e:install": "playwright install chromium"
