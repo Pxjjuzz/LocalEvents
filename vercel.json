@@ -4,8 +4,7 @@
     "server": {
       "root": "apps/server",
       "framework": "express",
-      "entrypoint": "src/serverless.ts",
-      "includeFiles": "migrations/**"
+      "entrypoint": "src/serverless.ts"
     },
     "web": {
       "root": "apps/web",
