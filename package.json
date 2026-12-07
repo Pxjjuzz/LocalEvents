@@ -2,6 +2,7 @@
   "name": "ai-personalised-local-events",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "AI-Based Personalised Local Events and Festival Discovery - offline, local-first event discovery for India",
   "workspaces": [
     "apps/*",
