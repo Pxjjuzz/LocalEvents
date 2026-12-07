@@ -4,7 +4,8 @@
     "server": {
       "root": "apps/server",
       "framework": "express",
-      "entrypoint": "src/serverless.ts"
+      "buildCommand": "npm run build",
+      "entrypoint": "dist/serverless.js"
     },
     "web": {
       "root": "apps/web",
