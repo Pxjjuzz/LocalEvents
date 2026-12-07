@@ -1,11 +1,15 @@
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
+import { readFileSync } from "node:fs";
 
 process.env.DATABASE_PATH = ":memory:";
 process.env.VERCEL = "1";
 process.env.SKIP_SEED = "false";
 
-const { default: handler } = await import("../apps/server/dist/serverless.js");
+const deployment = JSON.parse(readFileSync(new URL("../vercel.json", import.meta.url), "utf8"));
+const service = deployment.services.server;
+const entrypoint = new URL(`../${service.root}/${service.entrypoint}`, import.meta.url);
+const { default: handler } = await import(entrypoint.href);
 const server = createServer(handler);
 await new Promise((resolve, reject) => {
   server.once("error", reject);
