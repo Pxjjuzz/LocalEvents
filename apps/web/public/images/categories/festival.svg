@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#1E1833"/>
+      <stop offset="52%" stop-color="#6B2D38"/>
+      <stop offset="100%" stop-color="#D97B29"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.68" cy="0.58" r="0.45">
+      <stop offset="0%" stop-color="#FFD37A" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#F29538" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F29538" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="540" cy="340" r="260" fill="url(#sun)"/>
+  <!-- Horizon dunes / courtyard -->
+  <path d="M0 445 Q210 410 430 442 T800 430 L800 600 L0 600 Z" fill="#2A171E"/>
+  <path d="M0 495 Q250 465 520 490 T800 478 L800 600 L0 600 Z" fill="#170E14"/>
+  <!-- Heritage pavilion domes & arches -->
+  <path d="M120 445 V330 Q120 275 180 250 Q240 275 240 330 V445 Z" fill="#22121A"/>
+  <path d="M150 445 V360 Q150 328 180 328 Q210 328 210 360 V445 Z" fill="#FFB85C" fill-opacity="0.82"/>
+  <path d="M560 440 V315 Q560 255 630 225 Q700 255 700 315 V440 Z" fill="#22121A"/>
+  <path d="M595 440 V345 Q595 312 630 312 Q665 312 665 345 V440 Z" fill="#FFB85C" fill-opacity="0.72"/>
+  <!-- Festive bunting & hanging lanterns -->
+  <path d="M0 78 Q200 155 400 112 T800 84" fill="none" stroke="#F7C873" stroke-width="2.5" stroke-opacity="0.7"/>
+  <g fill="#FFBE6B">
+    <polygon points="80,104 94,138 108,107"/>
+    <polygon points="175,120 189,154 203,121" fill="#E85D4A"/>
+    <polygon points="275,123 289,157 303,122"/>
+    <polygon points="480,105 494,139 508,103" fill="#E85D4A"/>
+    <polygon points="585,99 599,133 613,97"/>
+    <polygon points="690,93 704,127 718,90" fill="#E85D4A"/>
+  </g>
+  <!-- Glowing diyas in foreground -->
+  <g transform="translate(320 490)">
+    <path d="M-24 12 Q0 30 24 12 Z" fill="#C96428"/>
+    <ellipse cx="0" cy="-2" rx="7" ry="13" fill="#FFE28A"/>
+  </g>
+  <g transform="translate(415 510)">
+    <path d="M-28 14 Q0 34 28 14 Z" fill="#C96428"/>
+    <ellipse cx="0" cy="-3" rx="8" ry="15" fill="#FFE28A"/>
+  </g>
+  <g transform="translate(505 488)">
+    <path d="M-22 11 Q0 28 22 11 Z" fill="#C96428"/>
+    <ellipse cx="0" cy="-2" rx="6" ry="12" fill="#FFE28A"/>
+  </g>
+</svg>

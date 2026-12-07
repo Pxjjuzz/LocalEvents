@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="cinema" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111524"/>
+      <stop offset="60%" stop-color="#212B42"/>
+      <stop offset="100%" stop-color="#4A322D"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#FFE09E" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFE09E" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#cinema)"/>
+  <!-- Projector beam -->
+  <polygon points="85,180 580,95 580,385 85,220" fill="url(#beam)"/>
+  <!-- Courtyard screen -->
+  <rect x="330" y="105" width="365" height="240" rx="8" fill="#F5EFE2" stroke="#FFBE6B" stroke-width="5"/>
+  <circle cx="480" cy="210" r="46" fill="#D96B38" fill-opacity="0.85"/>
+  <path d="M350 325 Q450 250 560 285 T680 255 V335 H350 Z" fill="#1C2538"/>
+  <!-- Audience silhouettes -->
+  <path d="M0 470 Q90 430 180 465 T360 462 T540 468 T720 460 L800 465 V600 H0 Z" fill="#0B0E17"/>
+</svg>

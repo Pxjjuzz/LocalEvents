@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="gallery" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2538"/>
+      <stop offset="50%" stop-color="#2E3F4F"/>
+      <stop offset="100%" stop-color="#C76D45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#gallery)"/>
+  <!-- Framed modern canvases on gallery wall -->
+  <rect x="95" y="105" width="230" height="310" rx="6" fill="#F5EFE6"/>
+  <circle cx="210" cy="230" r="68" fill="#D9683A"/>
+  <path d="M125 360 L210 245 L295 360 Z" fill="#1E2538"/>
+  <rect x="375" y="135" width="330" height="250" rx="6" fill="#151924" stroke="#FFBE6B" stroke-width="6"/>
+  <path d="M405 330 Q495 190 585 275 T675 215" fill="none" stroke="#FFBE6B" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="465" cy="215" r="24" fill="#79D6A4"/>
+  <!-- Gallery floor -->
+  <rect x="0" y="470" width="800" height="130" fill="#131620"/>
+</svg>

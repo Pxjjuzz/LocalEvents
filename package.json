@@ -1,0 +1,38 @@
+{
+  "name": "ai-personalised-local-events",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Based Personalised Local Events and Festival Discovery - offline, local-first event discovery for India",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c \"#FFBE6B,#79D6A4\" \"npm run dev -w @led/server\" \"npm run dev -w @led/web\"",
+    "build": "npm run build -w @led/web && npm run build -w @led/server",
+    "start": "npm run start -w @led/server",
+    "db:migrate": "npm run db:migrate -w @led/server",
+    "db:seed": "npm run db:seed -w @led/server",
+    "db:reset": "npm run db:reset -w @led/server",
+    "db:backup": "npm run db:backup -w @led/server",
+    "admin:create": "npm run admin:create -w @led/server --",
+    "import:events": "npm run import:events -w @led/server --",
+    "verify:sources": "npm run verify:sources -w @led/server",
+    "docs:sources": "node scripts/source-register.mjs",
+    "typecheck": "npm run typecheck -w @led/shared && npm run typecheck -w @led/server && npm run typecheck -w @led/web",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "test:e2e:install": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "22.20.0",
+    "concurrently": "9.2.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  }
+}

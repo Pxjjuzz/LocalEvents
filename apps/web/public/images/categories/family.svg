@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="park" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#284B63"/>
+      <stop offset="55%" stop-color="#E08E45"/>
+      <stop offset="100%" stop-color="#F2C063"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#park)"/>
+  <circle cx="620" cy="175" r="78" fill="#FFF0B8" fill-opacity="0.88"/>
+  <!-- Colourful kites in the sky -->
+  <polygon points="240,120 290,165 240,220 190,165" fill="#D94E41"/>
+  <path d="M240 220 Q220 275 260 325" fill="none" stroke="#F5EFE6" stroke-width="2.5"/>
+  <polygon points="430,90 465,125 430,165 395,125" fill="#FFBE6B"/>
+  <path d="M430 165 Q450 215 415 260" fill="none" stroke="#F5EFE6" stroke-width="2"/>
+  <!-- Rolling sunlit park hills -->
+  <path d="M0 420 Q220 355 460 415 T800 390 V600 H0 Z" fill="#2A5440"/>
+  <path d="M0 480 Q280 435 560 478 T800 465 V600 H0 Z" fill="#1C382B"/>
+</svg>

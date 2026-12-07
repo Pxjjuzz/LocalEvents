@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="sandstone" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#2D1D24"/>
+      <stop offset="50%" stop-color="#7B3E2E"/>
+      <stop offset="100%" stop-color="#D98A4E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sandstone)"/>
+  <!-- Layered Mughal / Rajasthani cusped arches -->
+  <path d="M60 600 V190 Q175 110 290 190 V600 Z" fill="#3B1E20" fill-opacity="0.72"/>
+  <path d="M260 600 V140 Q400 45 540 140 V600 Z" fill="#231215"/>
+  <path d="M310 600 V210 Q400 135 490 210 V600 Z" fill="#FFBE6B" fill-opacity="0.82"/>
+  <path d="M510 600 V190 Q625 110 740 190 V600 Z" fill="#3B1E20" fill-opacity="0.72"/>
+  <!-- Courtyard columns & warm reflection -->
+  <rect x="0" y="490" width="800" height="110" fill="#1B0F13"/>
+  <circle cx="400" cy="310" r="36" fill="#231215"/>
+  <circle cx="400" cy="310" r="18" fill="#FFBE6B"/>
+</svg>

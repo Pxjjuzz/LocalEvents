@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="stage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14182B"/>
+      <stop offset="55%" stop-color="#2B213A"/>
+      <stop offset="100%" stop-color="#6E352C"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#FFBE6B" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#D96B38" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D96B38" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#stage)"/>
+  <polygon points="400,20 140,480 660,480" fill="url(#spot)"/>
+  <circle cx="400" cy="240" r="150" fill="none" stroke="#FFBE6B" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="400" cy="240" r="215" fill="none" stroke="#FFBE6B" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- Acoustic / classical stage arch & soundwaves -->
+  <path d="M90 360 Q220 260 400 320 T710 290" fill="none" stroke="#FFBE6B" stroke-width="6" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M90 395 Q240 315 400 360 T710 340" fill="none" stroke="#F5F4F1" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.35"/>
+  <!-- Stage platform & audience silhouettes -->
+  <rect x="0" y="455" width="800" height="145" fill="#100E16"/>
+  <path d="M0 475 Q70 435 140 470 T290 465 T440 472 T590 462 T740 472 L800 468 L800 600 L0 600 Z" fill="#191624"/>
+  <!-- Center mic / sitar silhouette -->
+  <line x1="400" y1="220" x2="400" y2="455" stroke="#FFBE6B" stroke-width="5" stroke-linecap="round"/>
+  <rect x="387" y="190" width="26" height="42" rx="13" fill="#FFBE6B"/>
+</svg>

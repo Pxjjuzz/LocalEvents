@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B0C10" />
+    <title>Local Events India | AI-Based Personalised Local Events and Festival Discovery</title>
+    <meta
+      name="description"
+      content="An offline-first catalogue of verified Indian festivals, observances and public events, with a transparent local recommender. No cloud, no tracking, no invented listings."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      // Set the theme before first paint so a light-theme visitor never sees a flash.
+      (function () {
+        try {
+          var saved = localStorage.getItem("led-theme");
+          var theme = saved === "light" ? "light" : "dark";
+          document.documentElement.dataset.theme = theme;
+          if (theme === "light") document.documentElement.classList.add("light");
+          document.documentElement.style.colorScheme = theme;
+        } catch (error) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font-family: sans-serif; padding: 2rem">
+        This app needs JavaScript. It still runs entirely on your own machine.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="club" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C1216"/>
+      <stop offset="55%" stop-color="#4A1F24"/>
+      <stop offset="100%" stop-color="#291215"/>
+    </linearGradient>
+    <radialGradient id="amberSpot" cx="0.5" cy="0.38" r="0.48">
+      <stop offset="0%" stop-color="#FFBE6B" stop-opacity="0.82"/>
+      <stop offset="65%" stop-color="#D96B38" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D96B38" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#club)"/>
+  <circle cx="400" cy="235" r="245" fill="url(#amberSpot)"/>
+  <!-- Stage curtain folds -->
+  <path d="M0 0 H155 Q125 290 155 600 H0 Z" fill="#2D1116"/>
+  <path d="M800 0 H645 Q675 290 645 600 H800 Z" fill="#2D1116"/>
+  <!-- Vintage mic -->
+  <rect x="372" y="160" width="56" height="92" rx="28" fill="#F5EFE6"/>
+  <line x1="378" y1="192" x2="422" y2="192" stroke="#4A1F24" stroke-width="4"/>
+  <line x1="378" y1="212" x2="422" y2="212" stroke="#4A1F24" stroke-width="4"/>
+  <line x1="400" y1="252" x2="400" y2="480" stroke="#FFBE6B" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="400" cy="495" rx="150" ry="28" fill="#170B0E"/>
+</svg>

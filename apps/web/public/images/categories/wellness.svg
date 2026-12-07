@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A3A"/>
+      <stop offset="55%" stop-color="#3F6E65"/>
+      <stop offset="100%" stop-color="#E8B974"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#mist)"/>
+  <circle cx="400" cy="275" r="88" fill="#FFF0C2" fill-opacity="0.88"/>
+  <!-- Distant hills -->
+  <path d="M0 360 Q180 285 370 345 T800 320 V600 H0 Z" fill="#284A45"/>
+  <!-- Calm water & ripples -->
+  <rect x="0" y="405" width="800" height="195" fill="#18302E"/>
+  <ellipse cx="400" cy="460" rx="185" ry="18" fill="#F2C88B" fill-opacity="0.3"/>
+  <ellipse cx="400" cy="495" rx="120" ry="12" fill="#F2C88B" fill-opacity="0.22"/>
+  <!-- Lotus / pavilion silhouette -->
+  <path d="M350 405 Q400 340 450 405 Z" fill="#FFBE6B" fill-opacity="0.85"/>
+</svg>
