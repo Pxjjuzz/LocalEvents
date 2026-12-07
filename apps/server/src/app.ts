@@ -22,6 +22,17 @@ export function createApp() {
   app.set("trust proxy", config.isVercel ? 1 : "loopback");
   app.disable("x-powered-by");
 
+  if (config.isVercel) {
+    app.use((req, _res, next) => {
+      if (req.url === "/" || req.url === "") {
+        req.url = "/api/health";
+      } else if (!req.url.startsWith("/api/") && req.url !== "/api") {
+        req.url = `/api${req.url.startsWith("/") ? req.url : `/${req.url}`}`;
+      }
+      next();
+    });
+  }
+
   app.use(
     helmet({
       contentSecurityPolicy: false,
