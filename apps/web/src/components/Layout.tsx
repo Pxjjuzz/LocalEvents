@@ -130,6 +130,18 @@ export function Layout() {
                 {link.label}
               </NavLink>
             ))}
+            {!user ? (
+              <NavLink
+                to="/welcome"
+                className={({ isActive }) =>
+                  `relative inline-flex min-h-11 items-center rounded-xl px-3.5 text-sm font-medium transition-colors ${
+                    isActive ? "bg-surface-2 text-ink" : "text-muted hover:bg-surface hover:text-ink"
+                  }`
+                }
+              >
+                Start here
+              </NavLink>
+            ) : null}
           </nav>
 
           <form onSubmit={handleQuickSearch} className="hidden max-w-xs flex-1 xl:flex" role="search">
@@ -247,6 +259,7 @@ export function Layout() {
           <nav aria-label="Catalogue" className="text-sm">
             <p className="eyebrow mb-3">Catalogue</p>
             <ul className="grid gap-2">
+              <li><Link className="text-muted hover:text-ink" to="/welcome">Start here</Link></li>
               <li><Link className="text-muted hover:text-ink" to="/explore">Explore events</Link></li>
               <li><Link className="text-muted hover:text-ink" to="/festivals">Festivals by state</Link></li>
               <li><Link className="text-muted hover:text-ink" to="/calendar">Month calendar</Link></li>

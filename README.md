@@ -93,6 +93,7 @@ tests/e2e                Playwright journeys and screenshot capture
 | Route | Purpose |
 | --- | --- |
 | `/` | Editorial home, live counts, recommendation rails |
+| `/welcome` | Guest landing: product pitch, live counts, featured records |
 | `/explore` | Search, filters, chips, map, pagination |
 | `/festivals` | Public festivals separated from date-only observances |
 | `/calendar` | Month grid with public events and observances |

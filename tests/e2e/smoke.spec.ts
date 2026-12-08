@@ -24,6 +24,16 @@ test.describe("public pages", () => {
     await expect(page.getByRole("navigation", { name: "Categories" })).toBeVisible();
   });
 
+  test("landing page makes the pitch and links into the catalogue", async ({ page }) => {
+    await page.goto("/welcome");
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await expect(page.getByRole("link", { name: /Browse the catalogue/i }).first()).toBeVisible();
+    await expect(page.getByText("Verified upcoming", { exact: true })).toBeVisible();
+    await expect(page.getByText("States and UTs", { exact: true })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Built for a night out/i })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Start with what is actually on/i })).toBeVisible();
+  });
+
   test("plain-language search shows parsed chips and results", async ({ page }) => {
     await page.goto("/explore?q=free%20music%20in%20Bengaluru%20this%20weekend");
     await expect(page.getByText("Reading this as")).toBeVisible();
@@ -201,7 +211,7 @@ test.describe("signed-in journey", () => {
 });
 
 test.describe("layout resilience", () => {
-  const routes = ["/", "/explore", "/festivals", "/calendar", "/about", "/events/rann-utsav-2026-27", "/login"];
+  const routes = ["/", "/welcome", "/explore", "/festivals", "/calendar", "/about", "/events/rann-utsav-2026-27", "/login"];
 
   for (const theme of ["dark", "light"] as const) {
     test(`no horizontal overflow at 360px in the ${theme} theme`, async ({ page }) => {

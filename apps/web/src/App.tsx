@@ -4,6 +4,7 @@ import { Layout, ScrollToTop } from "./components/Layout";
 import { LoadingPanel } from "./components/ui";
 import { useAuth } from "./context/AuthContext";
 import { HomePage } from "./pages/HomePage";
+import { LandingPage } from "./pages/LandingPage";
 import { ExplorePage } from "./pages/ExplorePage";
 import { FestivalsPage } from "./pages/FestivalsPage";
 import { CalendarPage } from "./pages/CalendarPage";
@@ -68,6 +69,7 @@ export function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
+          <Route path="welcome" element={<LandingPage />} />
           <Route path="explore" element={<ExplorePage />} />
           <Route path="festivals" element={<FestivalsPage />} />
           <Route path="calendar" element={<CalendarPage />} />

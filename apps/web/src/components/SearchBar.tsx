@@ -7,11 +7,13 @@ export function SearchBar({
   onSearch,
   autoFocus = false,
   compact = false,
+  placeholder = "Try “free music in Bengaluru this weekend” or “food festivals under ₹500”",
 }: {
   initialValue?: string;
   onSearch?: (value: string) => void;
   autoFocus?: boolean;
   compact?: boolean;
+  placeholder?: string;
 }) {
   const [value, setValue] = useState(initialValue);
   const navigate = useNavigate();
@@ -46,7 +48,7 @@ export function SearchBar({
           autoFocus={autoFocus}
           value={value}
           onChange={(event) => setValue(event.target.value)}
-          placeholder="Try “free music in Bengaluru this weekend” or “food festivals under ₹500”"
+          placeholder={placeholder}
           className="min-w-0 flex-1 bg-transparent py-2 text-sm text-ink placeholder:text-muted focus:outline-none sm:text-base"
           autoComplete="off"
         />

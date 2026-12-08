@@ -1,5 +1,13 @@
 # Development log
 
+## 8 December 2026
+
+### Guest landing page
+
+- Added `/welcome`, a guest-facing landing page that pitches the product, shows live catalogue counts, explains the weighted ranking, and links into the catalogue.
+- Reused the existing `/api/meta` and `/api/recommendations?surface=home` endpoints, so the page degrades to honest fallback copy when the API is unreachable.
+- Linked the page from the desktop nav (guests only) and the footer, and added an end-to-end smoke test plus a 360px overflow check.
+
 ## 7 December 2026
 
 ### Foundation
